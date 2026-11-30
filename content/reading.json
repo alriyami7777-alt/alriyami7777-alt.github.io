@@ -1,6 +1,18 @@
 {
-  "lastReviewed": "2026-11-23",
+  "lastReviewed": "2026-11-30",
   "items": [
+    {
+      "id": "ncsc-agentic-attack-defence-20261124",
+      "type": "news",
+      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+      "authors": "Kris B, Ellen T and David Chismon",
+      "venue": "UK National Cyber Security Centre · Official blog",
+      "date": "2026-11-24",
+      "dateLabel": "24 November 2026",
+      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "summary": "NCSC describes how AI-agent frameworks accelerate exploitation of familiar security weaknesses. Its defensive guidance covers exposed assets, access controls, API protection and correlating activity across log sources.",
+      "relevance": "Connects behavioural monitoring with automated actors: request timing, varied endpoints and repeated errors may provide useful signals. These are operational observations, not a validated detection benchmark; NCSC cautions that future frameworks may be less conspicuous."
+    },
     {
       "id": "gao-ai-cybersecurity-20261120",
       "type": "news",
@@ -12,18 +24,6 @@
       "url": "https://www.gao.gov/products/gao-27-108458",
       "summary": "GAO examines how AI supports cyberattacks and defence, drawing on literature, stakeholder interviews and an expert meeting. It identifies obstacles involving evaluation criteria, data quality and privacy, integration and governance.",
       "relevance": "Useful context for testing security models and agents before operational use. The report discusses agent identity research, expanded testing environments and human authorisation for consequential actions as policy options, not binding requirements."
-    },
-    {
-      "id": "nist-agent-identity-design-tenets-20261027",
-      "type": "news",
-      "title": "Design Tenets for Agent Identity Management Systems",
-      "authors": "Harold Booth, Bill Fisher, Ryan Galluzzo and Tom Clancy",
-      "venue": "NIST Cybersecurity Insights · Official blog",
-      "date": "2026-10-27",
-      "dateLabel": "27 October 2026",
-      "url": "https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems",
-      "summary": "NIST outlines ten initial design principles for agent identity and access, including distinct identities, constrained delegation, short-lived permissions and human review. This is a project blog discussion, not a final standard.",
-      "relevance": "Useful for examining how automated actions can be traced to their originator and how access can be revoked when behaviour changes. It also separates permission enforcement from an agent's reasoning."
     },
     {
       "id": "insider-fraud-behavioural-pathways-2026",
